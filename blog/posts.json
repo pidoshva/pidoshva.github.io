@@ -3,8 +3,8 @@
     {
       "slug": "building-oaro",
       "title": "Building Oaro, a Private Home for Group Trips",
-      "date": "2026-10-09",
-      "excerpt": "I've been building Oaro: one private space per trip for the plan, the budget, the stays and every photo anyone took. A web app and a native iPhone app on almost no backend. What's in it, how it's built, and where to try it.",
+      "date": "2026-12-01",
+      "excerpt": "Oaro is one private space per trip for the plan, the money, the stays and every photo anyone took, on the web and iPhone. A quick intro and what I'm working on now: planning from the chat, Year in Travel, a public API and more.",
       "tags": ["side-project", "ios", "react", "firebase"],
       "draft": false
     },
