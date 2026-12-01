@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "crawler",
+      "title": "crawler, a Desktop Pet for the Mac",
+      "date": "2026-12-01",
+      "excerpt": "A small spider that walks around your Mac's desktop on IK legs, follows the cursor, highlights the words it walks over and keeps itself busy when idle.",
+      "tags": ["side-project", "swift", "macos", "procedural-animation"],
+      "draft": false
+    },
+    {
       "slug": "building-oaro",
       "title": "Building Oaro, a Private Home for Group Trips",
       "date": "2026-12-01",
