@@ -1,6 +1,128 @@
 {
   "summaries": [
     {
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-05",
+      "generated": "2026-12-05T14:02:50.859229+00:00",
+      "trigger": "schedule",
+      "summary": "Shipped 117 commits across 5 repos this week: major performance & reliability fixes in OrderProtection/monolog (TypeScript) and cart-widget, 102 commits advancing Ori's desktop pet features (oaro, JavaScript), plus crawler launch and portfolio updates. Reviewed Redis resilience and partner payout features.",
+      "highlights": [
+        "monolog (OrderProtection): Shipped reship logic fix, webhook rate-limiting, payload logging optimization, and claims-svc recovery improvements across 6 commits",
+        "oaro: Implemented 102 commits advancing chat system, profile linking, frame loop optimization, Ori moment mechanics (paw grips, scrim effects), Ask Ori stage compaction, and Apply pinning features",
+        "cart-widget (OrderProtection): Fixed network access declaration on every deploy, startup timeout handling, and removed V1 settings fallback across 4 commits",
+        "crawler: Launched procedural spider desktop pet for macOS with README badges and documentation (3 commits, Swift)",
+        "pidoshva.github.io: Added crawler launch blog post and refreshed Oaro progress update (2 commits, JavaScript)",
+        "monolog (OrderProtection): Reviewed feat(valet) negative partner shares display and fix(merchant-svc,shopify-svc) Redis fullness resilience PRs from teammates"
+      ],
+      "repos": [
+        "cart-widget",
+        "crawler",
+        "monolog",
+        "oaro",
+        "pidoshva.github.io"
+      ],
+      "prs": [
+        {
+          "title": "[ENG-6753] fix(shopify-svc): reship without OP line when OP product missing",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(shopify-svc): rate-limit webhook update workers so bulk edits can't choke the service",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Blog: add a post about crawler",
+          "repo": "pidoshva.github.io",
+          "org": "",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Refresh the Oaro blog post",
+          "repo": "pidoshva.github.io",
+          "org": "",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(checkout-extensibility): declare the storefront widget's network access on every app deploy",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(utils): clear the startup timeout timer and report timed-out requests",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(utils): drop the dead V1 settings fallback and time out startup fetches",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "[ENG-6716] feat(claims-svc): mark resolution failure alerts resolved when a later delivery goes through",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "feat(valet): add a Christmas theme behind the seasonal theme switches",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "[ENG-6707] feat(valet): show negative partner shares and brand payout",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "[ENG-6726] fix(merchant-svc,shopify-svc): stay up when Redis is full",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "reviewer"
+        }
+      ],
+      "repo_orgs": {
+        "monolog": "OrderProtection",
+        "cart-widget": "OrderProtection"
+      },
+      "repo_languages": {
+        "monolog": "TypeScript",
+        "oaro": "JavaScript",
+        "crawler": "Swift",
+        "cart-widget": "TypeScript",
+        "pidoshva.github.io": "JavaScript"
+      },
+      "languages": [
+        "JavaScript",
+        "Swift",
+        "TypeScript"
+      ],
+      "stats": {
+        "commits": 117,
+        "prs": 9,
+        "repos_active": 5
+      }
+    },
+    {
       "week_start": "2026-11-23",
       "week_end": "2026-11-28",
       "generated": "2026-11-28T13:56:53.678066+00:00",
