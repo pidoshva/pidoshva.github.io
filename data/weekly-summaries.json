@@ -1,6 +1,107 @@
 {
   "summaries": [
     {
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-12",
+      "generated": "2026-12-12T20:27:51.805668+00:00",
+      "trigger": "schedule",
+      "summary": "Shipped refund and reship fixes across OrderProtection/monolog (TypeScript), implemented a HubSpot-integrated check-finding engine for Implimesh, and released v1.71.1 of oaro with badge-system updates. Reviewed console-management and consent-tracking features across Implimesh PRs.",
+      "highlights": [
+        "oaro: Shipped v1.71.1 and v1.70.2\u2013v1.70.3 releases with badge-data system, founder/co-founder role locking, and Ori assistant UI on receipts and invite workflows",
+        "monolog (OrderProtection): Fixed bigcommerce reship logic to exclude quantity-0 lines and prevented double-refunds on retried shopify transactions",
+        "monolog (OrderProtection): Refactored shopify-svc retry guard and added claims-svc validation for missing reship orders",
+        "implimesh: Shipped HubSpot-integrated check-finding engine with hash-bound approval runner in PR #430",
+        "implimesh: Implemented check-as-finding feature with finding counts for HubSpot Fix A1 (PR #429)",
+        "geleus-io: Added GeoFinder geolocation tool at /geofinder with client-side API key support",
+        "implimesh: Reviewed operator console management and key-rotation labeling features (PRs #417, #419)",
+        "implimesh: Reviewed consent-operator naming and brand-aware portal approval PR #427"
+      ],
+      "repos": [
+        "geleus-io",
+        "implimesh",
+        "monolog",
+        "oaro"
+      ],
+      "prs": [
+        {
+          "title": "Runner: a fix engine with a hash-bound approval, and HubSpot option-restore",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "A check can end as a finding, with counts beside it (HubSpot Fix A1)",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "[ENG-6775] fix(bigcommerce-svc): reship a substitute without the quantity-0 line it replaced",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "[ENG-6777] fix(claims-svc): look again before calling a reship order missing",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "[ENG-6776] fix(shopify-svc): stop a refund retry once its items are already refunded",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "A rotated key says it is a rotation, and internal mail goes to the company inbox",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "Operators are managed from the console, not by a SQL insert",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "A consent recorded in the console names its operator, and portal approval reads the plan's own brand",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "reviewer"
+        }
+      ],
+      "repo_orgs": {
+        "implimesh": "Implimesh",
+        "monolog": "OrderProtection"
+      },
+      "repo_languages": {
+        "implimesh": "JavaScript",
+        "geleus-io": "HTML",
+        "monolog": "TypeScript",
+        "oaro": "JavaScript"
+      },
+      "languages": [
+        "HTML",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "stats": {
+        "commits": 19,
+        "prs": 5,
+        "repos_active": 4
+      }
+    },
+    {
       "week_start": "2026-11-30",
       "week_end": "2026-12-05",
       "generated": "2026-12-05T14:02:50.859229+00:00",
