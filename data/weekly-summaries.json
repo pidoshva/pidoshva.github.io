@@ -1,6 +1,195 @@
 {
   "summaries": [
     {
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-19",
+      "generated": "2026-12-19T10:30:10.186647+00:00",
+      "trigger": "schedule",
+      "summary": "Shipped 83 commits across 7 repos, primarily on oaro (74 commits) with chat, settings, and invite-link features. Authored web designer API support in TKL_webformsdesigner and TKL_web-flexgui (C#, TypeScript). Merged monolog fixes and tkl-reference docs; reviewed 8 Implimesh PRs on audit, portal, and HubSpot features.",
+      "highlights": [
+        "oaro: Shipped chat, settings, notifications, invite-link, and account management features; fixed Firestore sync and UI rendering across 74 commits",
+        "monolog (OrderProtection): Shipped order-items migration fix ensuring backfilled policies receive insured amounts; merged 2 PRs, 5 additional fixes pending",
+        "TKL_webformsdesigner & TKL_web-flexgui: Implemented designer API support for training-course controls and foundation integration across C# and TypeScript",
+        "tkl-reference (camEBSC): Added TKL Dev DB tracks, local-first workflow docs, and web FlexGUI integration design; merged 3 PRs including Mac setup guide",
+        "Reviewed implimesh (Implimesh): Audited 8 PRs covering site audits, portal fixes, HubSpot consent, brand messaging, and AI-generated email workflows"
+      ],
+      "repos": [
+        "TKL_web-flexgui",
+        "TKL_webformsdesigner",
+        "implimesh",
+        "monolog",
+        "oaro",
+        "tkl-reference",
+        "web-flexgui"
+      ],
+      "prs": [
+        {
+          "title": "Runner: a fix engine with a hash-bound approval, and HubSpot option-restore",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI: first version of the web form designer",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "fix(orders-svc): give backfilled policies a real insured amount",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "docs(imp): add protected customer data grant to CE onboarding",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(shopify-svc): reship an order that has no Shopify customer",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "fix(claims-svc): keep a 0% draft-order line so the invoice is created",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "fix(shopify-svc): refund only the flat-rate line, not the whole resolution",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "Running the stand on a Mac, and the other TKL contacts (follow-up to #3)",
+          "repo": "tkl-reference",
+          "org": "camEBSC",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "Running the stand on a Mac, and the other TKL contacts",
+          "repo": "tkl-reference",
+          "org": "camEBSC",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Dec 15 call notes: TKL Dev DB tracks, local-first workflow, and FlexGUI/Flow Builder confirmation",
+          "repo": "tkl-reference",
+          "org": "camEBSC",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI integration design and sample package map",
+          "repo": "tkl-reference",
+          "org": "camEBSC",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "An audit becomes a drafted \"3 things I noticed\" email, with code choosing and checking what Claude writes",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "reviewer"
+        },
+        {
+          "title": "Free site audit: crawler and Request an audit flow (ships dark)",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "reviewer"
+        },
+        {
+          "title": "A month where nothing broke gets a note from the team, written by Claude and approved by an operator",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "reviewer"
+        },
+        {
+          "title": "The portal says who applies a fix by plan, who wrote last, and prices plans in the site's words",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "Fix: plant HubSpot breaks on a test portal, and a console Fixes page that walks one fix end to end",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "The HubSpot Fix design lives in the repo, and the briefing carries what its review caught",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "Site: implimesh.com passes the #426 audit checks (meta, files, privacy and terms drafts)",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "reviewer"
+        },
+        {
+          "title": "A consent recorded in the console names its operator, and portal approval reads the plan's own brand",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "The portal stops telling a brand untrue things about who did what and what is waiting on them",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        }
+      ],
+      "repo_orgs": {
+        "monolog": "OrderProtection",
+        "tkl-reference": "camEBSC",
+        "implimesh": "Implimesh",
+        "web-flexgui": "turnKey-lender-enterprise"
+      },
+      "repo_languages": {
+        "monolog": "TypeScript",
+        "TKL_webformsdesigner": "C#",
+        "oaro": "JavaScript",
+        "tkl-reference": "Python",
+        "implimesh": "JavaScript"
+      },
+      "languages": [
+        "C#",
+        "JavaScript",
+        "Python",
+        "TypeScript"
+      ],
+      "stats": {
+        "commits": 83,
+        "prs": 11,
+        "repos_active": 7
+      }
+    },
+    {
       "week_start": "2026-12-07",
       "week_end": "2026-12-12",
       "generated": "2026-12-12T20:27:51.805668+00:00",
