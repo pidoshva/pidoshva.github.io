@@ -34,7 +34,6 @@
     languages: 'list spoken languages',
     projects: 'list projects',
     certifications: 'list certifications',
-    about: 'about me',
     all: 'show all details',
     goodies: 'open the goodies section',
     blog: 'open the blog section',
@@ -80,7 +79,6 @@
   }
 
   var certifications = [
-    f('---') + '\n' + h('Agile Project Management Certificate') + '\n' + s('Spring 2025') + '\nUdemy\n\r',
     f('---') + '\n' + h('Programmer Certificate') + '\n' + s('Fall 2022') + '\nUtah Valley University\n\r'
   ];
 
@@ -91,7 +89,7 @@
     '- Built the extended warranty product: data model, event pipelines, admin configuration, A/B tests, \n  and the cart and checkout selector.\n' +
     '- Extended the claims AI to apply merchant-approved order tags, and traced production pricing and \n  refund bugs to their root causes.\n\r',
 
-    f('---') + '\n' + h('Co-founder, Software Engineer') + '\nImpliMesh\n' + s('August 2026 - Present') + '\n\n' +
+    f('---') + '\n' + h('Principal Architect') + '\nImpliMesh\n' + s('August 2026 - Present') + '\n\n' +
     '- Building a service that sets up the platforms a brand runs on, checks every connection around the \n  clock, and flags what breaks.\n' +
     '- Own the architecture: TypeScript services on Cloudflare and a Go runner for platform checks.\n\r',
 
@@ -131,11 +129,6 @@
   var softSkills = [bar('Problem-Solving', 100), bar('Communication', 100), bar('Team Collaboration', 100), bar('Time Management', 100)];
   var languages = [bar('English', 100), bar('Russian', 100), bar('Ukrainian', 100)];
 
-  var misc = [
-    h('about me') + '\n' +
-    '- I love coding, skiing, and camping.\n- Used to be in the top 1% of Destiny 1 gamers.\n- Passionate about software development and automation.\n- Enjoy weight training and tracking fitness progress.\n- Geleus – my universal nickname.\n'
-  ];
-
   var source =
     '⠀⠀⠀⠀⢀⣀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣶⣶⡄⠀⠀⠀⠀⠀⠀⠀⠀\n' +
     '⠀⠀⠀⠀⣿⣿⡿⣿⣿⣶⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡾⠛⠉⢻⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀\n' +
@@ -158,7 +151,7 @@
     '⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢞⣄⠀⠙⠿⣼⡮⠽⠃⠀⣠⠞⠀⣠⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀\n' +
     '⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⠷⣶⣂⡙⠙⠉⢉⣉⣀⡤⠞⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀\n';
 
-  var all = [whois, social(), work, education, skills, softSkills, languages, projects, certifications, misc, source];
+  var all = [whois, social(), work, education, skills, softSkills, languages, projects, certifications, source];
 
   var narrow = window.innerWidth <= 760; // the block-letter banner wraps on phones
   var banner = (narrow ? h('VADIM PIDOSHVA') + '  ' + f('v2') + '\n\n' :
@@ -205,7 +198,6 @@
         case 'languages': echoArray(languages); break;
         case 'projects': echoArray(projects); break;
         case 'certifications': echoArray(certifications); break;
-        case 'about': echoArray(misc); break;
         case 'help': case '?': t.echo(help); break;
         case 'demo': t.echo(f('starting the story \u2026  ') + f('space: next \u00b7 \u2190 back \u00b7 p: pause \u00b7 esc: exit')); if (F0.startDemo) setTimeout(F0.startDemo, 350); break;
         case 'all': echoArray(all.flat(1)); break;
