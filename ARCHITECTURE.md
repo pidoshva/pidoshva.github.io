@@ -342,7 +342,7 @@ journal — run `gh workflow run weekly-summary.yml` or wait for the cron.
   with `?v=N` in the HTML. **Bump `N` whenever you edit that file**, or stale assets get
   served (this caused repeated "still broken" reports). Bump across every HTML file that
   references the asset. Current snapshot (will drift — treat the *rule* as the source of truth):
-  `styles.css?v=31`, `geo.js?v=4` (all four pages), `spatial.js?v=15`, `resume.js?v=4` (lazy), `goodies.js?v=5`, `blog.js?v=3`,
+  `styles.css?v=31`, `geo.js?v=4` (all four pages), `spatial.js?v=16`, `resume.js?v=5` (lazy), `goodies.js?v=5`, `blog.js?v=3`,
   `contributions.js?v=8`, `cluster.js?v=17` (fallback pages). `summary.js`, `profile.js`, `lang-colors.js`, `nav.js`,
   and `lib/*` are currently unversioned. Blog **content** (`.md`/`.json`) is handled by the
   `cache:'no-cache'` fetch instead of a version query.

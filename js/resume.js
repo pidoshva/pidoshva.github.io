@@ -68,7 +68,7 @@
     k('Location:') + '\t\tLehi, UT\n' +
     k('Email:') + '\t\t\tpidoshva.vadim@gmail.com\n' +
     k('Homepage:') + '\t\thttps://geleus.com/\n\n' +
-    'Full-stack Software Engineer specializing in distributed microservices, e-commerce \nplatform integrations, and modern web applications. Building scalable systems with \nTypeScript, NestJS, Vue, and React across the entire stack.\n' +
+    'Full-stack Software Engineer specializing in distributed microservices, e-commerce \nplatform integrations, and modern web applications. Building scalable systems with \nTypeScript, NestJS, Vue, React, and Go across the entire stack.\n' +
     '\r'
   ];
 
@@ -86,12 +86,16 @@
 
   var work = [
     f('---') + '\n' + h('Software Engineer') + '\nOrderProtection.com\n' + s('Lehi, UT') + '\n' + s('April 2025 - Present') + '\n\n' +
-    '- Developed and maintained features across a 14+ NestJS microservices platform powered by GraphQL \n  Federation, Kafka, and BullMQ for e-commerce order protection at scale.\n' +
-    '- Built multi-platform cart protection widgets using Web Components and React, shipping to Shopify \n  and Fluid storefronts via event-driven architecture.\n' +
-    '- Engineered warranty management, claims categorization, and policy systems handling merchant \n  order protection workflows end-to-end.\n' +
-    '- Contributed to customer-facing Vue 3/Nuxt 3 dashboards and Shopify Checkout Extensibility \n  integrations with dynamic configuration and A/B testing.\n\r',
+    '- Build and maintain features across 15+ NestJS microservices powered by GraphQL Federation, Kafka, \n  and BullMQ, protecting e-commerce orders at scale.\n' +
+    '- Automated widget installation on Shopify and BigCommerce, turning a manual per-store engineering \n  task into a one-click job an AI agent runs and verifies.\n' +
+    '- Built the extended warranty product: data model, event pipelines, admin configuration, A/B tests, \n  and the cart and checkout selector.\n' +
+    '- Extended the claims AI to apply merchant-approved order tags, and traced production pricing and \n  refund bugs to their root causes.\n\r',
 
-    f('---') + '\n' + h('Full-stack Developer') + '\nUtah County Health Department\n' + s('Orem, UT') + '\n' + s('August 2024 - Present') + '\n\n' +
+    f('---') + '\n' + h('Co-founder, Software Engineer') + '\nImpliMesh\n' + s('August 2026 - Present') + '\n\n' +
+    '- Building a service that sets up the platforms a brand runs on, checks every connection around the \n  clock, and flags what breaks.\n' +
+    '- Own the architecture: TypeScript services on Cloudflare and a Go runner for platform checks.\n\r',
+
+    f('---') + '\n' + h('Full-stack Developer') + '\nUtah County Health Department\n' + s('Orem, UT') + '\n' + s('August 2024 - May 2025') + '\n\n' +
     '- Built a patient filtering and nurse assignment platform from the ground up, streamlining \n  workflows for county health staff across multiple departments.\n' +
     '- Architected full-stack solution with UI components and backend logic to manage 10,000+ patient \n  records with CSV data integration and real-time filtering.\n' +
     '- Drove iterative improvements through cross-functional collaboration, incorporating nurse feedback \n  to optimize system performance and usability.\n' +
