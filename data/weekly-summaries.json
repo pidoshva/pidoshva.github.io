@@ -1,6 +1,328 @@
 {
   "summaries": [
     {
+      "week_start": "2026-12-21",
+      "week_end": "2026-12-26",
+      "generated": "2026-12-26T11:29:37.920089+00:00",
+      "trigger": "schedule",
+      "summary": "Shipped major web form designer features across web-flexgui (C#), fixed critical service bugs in monolog (TypeScript), and updated portfolio. Reviewed audit and pricing features in implimesh, and infrastructure changes across OrderProtection projects.",
+      "highlights": [
+        "web-flexgui (turnKey-lender-enterprise): Implemented 5-part web form designer with API integration, training features, Redis keys, and unified startup orchestration.",
+        "monolog (OrderProtection): Fixed email logo delivery across templates, Shopify refund logic, draft-order invoice creation, and customer message debouncing.",
+        "implimesh: Shipped KMS audit documentation and HubSpot case list improvements; reviewed audit findings workflow and site compliance updates.",
+        "oaro: Released v1.73.0 with photo gallery, poll persistence, and text rendering improvements across multiple features.",
+        "pidoshva.github.io: Updated resume with ImpliMesh role, refreshed OrderProtection details, and trimmed certifications.",
+        "Reviewed implimesh#467, #420, #431: Dead key reconnection flow, test account access, and site audit compliance.",
+        "Reviewed OrderProtection/implementation#79 and implimesh#421-#434: Zendesk legacy documentation, free audit crawler, and AI-assisted team notes.",
+        "TKL_web-flexgui: Pinned .NET SDK version and migrated designer API into repository for unified maintenance."
+      ],
+      "repos": [
+        "TKL_web-flexgui",
+        "cart-widget",
+        "implementation",
+        "implimesh",
+        "monolog",
+        "oaro",
+        "pidoshva.github.io",
+        "web-flexgui"
+      ],
+      "prs": [
+        {
+          "title": "Docs: the HubSpot Fix case list (#447, #448, #449)",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "mesh kms audit: look for AsymmetricDecrypt, the call the runner makes",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Give web-flexgui its own Redis keys",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI: API calls for the form assistant's tools",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Resume: trim the about section and Agile cert, update ImpliMesh title",
+          "repo": "pidoshva.github.io",
+          "org": "",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Resume: add ImpliMesh and refresh current work",
+          "repo": "pidoshva.github.io",
+          "org": "",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Disconnecting a platform destroys our sealed copy of the key (#442)",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI: bring the reviewed #3\u2013#6 into main",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI: first version of the web form designer",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "closed",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI (5/5): start the API and the designer together",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI (4/5): the designer's training-course features",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI (3/5): API endpoints for the training-course features",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI (2/5): move the designer API into this repo, unchanged",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "Web FlexGUI (1/5): the web form designer",
+          "repo": "web-flexgui",
+          "org": "turnKey-lender-enterprise",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(valet,communications-svc): make the email logo stick and reach customers",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(claims-svc): keep long automation runs alive and debounce customer messages",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(shopify-svc): refund only the flat-rate line, not the whole resolution",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(claims-svc): keep a 0% draft-order line so the invoice is created",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "fix(shopify-svc): reship an order that has no Shopify customer",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "author"
+        },
+        {
+          "title": "[ENG-6012] feat(shared-constants): widget config v2 library \u2014 envelope, roles, adoption, bindings, validator",
+          "repo": "monolog",
+          "org": "OrderProtection",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "[ENG-6098] fix: let an oversized single-word chip title break instead of overflowing",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "feat(cart-widget,checkout-widget): read the country list under its new name",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "feat: add configurable variant rounding",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "closed",
+          "role": "author"
+        },
+        {
+          "title": "Fix warranty pricing hierarchy and remove UK IP block",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "closed",
+          "role": "author"
+        },
+        {
+          "title": "allow label to exclude deployment to v1 and v2 test stores",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "closed",
+          "role": "author"
+        },
+        {
+          "title": "fix: remove --force flag to allow shopify CLI to map UIDs when needed",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "closed",
+          "role": "author"
+        },
+        {
+          "title": "fix: organize test store deployment",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "closed",
+          "role": "author"
+        },
+        {
+          "title": "test: Clawdbot test PR",
+          "repo": "cart-widget",
+          "org": "OrderProtection",
+          "state": "closed",
+          "role": "author"
+        },
+        {
+          "title": "Runner: a fix engine with a hash-bound approval, and HubSpot option-restore",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "author"
+        },
+        {
+          "title": "A dead key's issue waits on the brand and offers Reconnect, as its email does",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "reviewer"
+        },
+        {
+          "title": "Build list: a signed brand's audit findings become a work list on their account page",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "Console: open a test account as its customer on staging (#418)",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "reviewer"
+        },
+        {
+          "title": "Site: implimesh.com passes the #426 audit checks (meta, files, privacy and terms drafts)",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "open",
+          "role": "reviewer"
+        },
+        {
+          "title": "Pricing: Resolve tier at $1,800, builds from $3,000 with Watch months and a 90-day warranty",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "An audit becomes a drafted \"3 things I noticed\" email, with code choosing and checking what Claude writes",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "docs: Mark the Zendesk API-token setup as legacy",
+          "repo": "implementation",
+          "org": "OrderProtection",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "Free site audit: crawler and Request an audit flow (ships dark)",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        },
+        {
+          "title": "A month where nothing broke gets a note from the team, written by Claude and approved by an operator",
+          "repo": "implimesh",
+          "org": "Implimesh",
+          "state": "merged",
+          "role": "reviewer"
+        }
+      ],
+      "repo_orgs": {
+        "monolog": "OrderProtection",
+        "implimesh": "Implimesh",
+        "web-flexgui": "turnKey-lender-enterprise",
+        "cart-widget": "OrderProtection",
+        "implementation": "OrderProtection"
+      },
+      "repo_languages": {
+        "monolog": "TypeScript",
+        "implimesh": "JavaScript",
+        "web-flexgui": "C#",
+        "pidoshva.github.io": "JavaScript",
+        "oaro": "JavaScript",
+        "TKL_web-flexgui": "C#",
+        "cart-widget": "TypeScript",
+        "implementation": "TypeScript"
+      },
+      "languages": [
+        "C#",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "stats": {
+        "commits": 33,
+        "prs": 22,
+        "repos_active": 8
+      }
+    },
+    {
       "week_start": "2026-12-14",
       "week_end": "2026-12-19",
       "generated": "2026-12-19T10:30:10.186647+00:00",
